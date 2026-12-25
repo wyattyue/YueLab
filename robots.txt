@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://wyattyue.github.io/YueLab//sitemap.xml
+Sitemap: https://wyattyue.github.io/sitemap.xml
