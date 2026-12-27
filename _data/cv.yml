@@ -1,8 +1,8 @@
 cv:
-  name: Albert Einstein
-  label: Scientist
-  email: einstein@example.com
-  location: Princeton, NJ
+  name: Wyatt Yue
+  label: Professor of Structural Biology
+  email: wyatt.yue@newcastle.ac.uk
+  location: Newcastle upon Tyne, UK
   image: ""
   summary: Structural biologist - metabolic enzymes, rare diseases, drug discovery
 
