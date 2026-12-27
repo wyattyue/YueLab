@@ -6,7 +6,7 @@ subtitle: <a href='https://www.ncl.ac.uk/medical-sciences/research/institutes/bi
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: wyatt.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>Cookson Building M3.032A</p>
