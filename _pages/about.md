@@ -27,7 +27,11 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+I hold a chair at the Newcastle University [Biosciences Institute](https://www.ncl.ac.uk/medical-sciences/research/institutes/biosciences/) as Professor of Structural Biology. I lead a team of postdoc and graduate researchers in the [Yue lab](https://www.staff.ncl.ac.uk/yuelab/), integrated into the [Newcastle Structural Biology Laboratory](https://nusbf.ncl.ac.uk/).
+
+My research focuses on a molecular understanding towards the cause and therapy for rare metabolic diseases. I am a co-lead in the University's rare disease therapeutic accelerator initiative [NE-BRIDGE](https://www.ncl.ac.uk/who-we-are/strategy/strengths/ageing-health/rare-diseases/), the drug discovery arm of the [Newcastle Centre for Rare Diseases](https://www.ncl.ac.uk/rare-diseases/). 
+
+You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
 
 Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
 
