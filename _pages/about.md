@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='https://www.ncl.ac.uk'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: <a href='https://www.ncl.ac.uk/medical-sciences/research/institutes/biosciences'>Affiliations</a>. Address. Contacts. Motto. Etc.
 
 profile:
   align: right
